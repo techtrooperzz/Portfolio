@@ -64,6 +64,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenBooking }) => {
                     </a>
                     <a
                         href="https://www.linkedin.com/in/techtrooperzz/"
+                        target='_blank'
                         className="w-10 h-10 rounded-full border border-white/10 bg-white/5 flex items-center justify-center text-slate-400 hover:text-white hover:border-white/25 hover:bg-white/10 transition-all duration-200"
                         title="LinkedIn"
                         aria-label="LinkedIn"
@@ -71,7 +72,8 @@ export const Footer: React.FC<FooterProps> = ({ onOpenBooking }) => {
                         <CiLinkedin size={22}/>
                     </a>
                     <a
-                        href="#"
+                        href="https://www.instagram.com/techtrooperzz.in/"
+                        target='_blank'
                         className="w-10 h-10 rounded-full border border-white/10 bg-white/5 flex items-center justify-center text-slate-400 hover:text-white hover:border-white/25 hover:bg-white/10 transition-all duration-200"
                         title="Instagram"
                         aria-label="Instagram"
